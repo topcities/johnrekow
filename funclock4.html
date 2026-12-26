@@ -1,0 +1,273 @@
+<html>
+<SCRIPT LANGUAGE="JavaScript">  
+<!--  
+function open() {return true;}  
+//-->  
+</SCRIPT> 
+<head>
+<META HTTP-EQUIV="Pragma" CONTENT="no-cache">
+<META HTTP-EQUIV="Expires" CONTENT="-1">
+<META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+<META NAME="ROBOTS" CONTENT="NONE, NOARCHIVE">
+<META NAME="GOOGLEBOT" CONTENT="NOARCHIVE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="facebookexternalhit" content="noindex">
+<meta name="Facebot" content="noindex">
+<meta property="og:restrictions:country" content="ALL">
+<meta property="og:restrictions:age" content="100">
+<meta property="og:title" content="Content Not Available">
+<meta property="og:description" content="This page cannot be shared.">
+<meta property="og:type" content="error">
+<NOSCRIPT>
+<!-- <BODY> -->
+</NOSCRIPT>
+<SCRIPT LANGUAGE="JavaScript">  
+<!--  
+function open() {return true;}  
+//-->  
+</SCRIPT>
+<SCRIPT> 
+<!-- eval(unescape("%69%66%28%74%6f%70%21%3d%73%65%6c%66%29%7b%74%6f%70%2e%6c%6f%63%61%74%69%6f%6e%2e%68%72%65%66%3d%73%65%6c%66%2e%6c%6f%63%61%74%69%6f%6e%2e%68%72%65%66%3b%7d%0a")); 
+//--> 
+</SCRIPT> 
+<title>FunClock 4 - 2H31</title>
+<meta http-equiv="Expires" content="Tue, 04 Dec 1997 21:29:02 GMT">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Cache-Control" content="no-cache">
+<!-- The clock design is inspired by the circa 1952 General Electric Telechron Yellow Electric Wall Clock, Model 2H31. -->
+<style>
+  :root {
+    --background: #252826;
+    --case: #eee4cc;
+    --case-edge: #b9aa8a;
+    --dial: #f1d66c;
+    --ink: #28251e;
+    --red: #bd3029;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    display: grid;
+    place-items: center;
+    background: #FDFCC9;
+  }
+
+  .clock {
+    width: min(88vw, 580px);
+    filter: drop-shadow(0 24px 23px rgba(0,0,0,.4));
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .case {
+    fill: var(--dial);
+    stroke: #fff7e7;
+    stroke-width: 2;
+  }
+
+  .case-rim {
+    fill: none;
+    stroke: var(--dial);
+    stroke-width: 7;
+  }
+
+  .dial {
+    fill: #fff;
+    stroke: #cfb64e;
+    stroke-width: 2;
+  }
+
+  .number {
+    fill: var(--ink);
+    font-family: "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 37px;
+    letter-spacing: -2px;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+
+  .hour-dot { fill: var(--red); }
+  .minute-dot { fill: #302d26; }
+
+  .hour-hand,
+  .minute-hand {
+    fill: #26231e;
+    stroke: #171612;
+    stroke-width: 1;
+    stroke-linejoin: round;
+  }
+
+  .second-line {
+    fill: none;
+    stroke: var(--red);
+    stroke-width: 3;
+    stroke-linecap: round;
+  }
+
+  .second-tip {
+    fill: none;
+    stroke: var(--red);
+    stroke-width: 2.7;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+
+  .hub {
+    fill: #d0be82;
+    stroke: #29261e;
+    stroke-width: 2;
+  }
+
+  .brand {
+    fill: #6a5728;
+    font: 600 9px Georgia, serif;
+    letter-spacing: 1.8px;
+    text-anchor: middle;
+  }
+</style>
+</head>
+<body>
+<main class="clock" aria-label="Square yellow electric clock showing local time">
+<svg viewBox="0 0 500 500" role="img" aria-labelledby="title description">
+  <title id="title">Square yellow electric wall clock</title>
+  <desc id="description">
+    A clean square yellow clock with aligned numeral rows and columns,
+    sixty dots on an inset rounded-square path, dark asymmetric hands,
+    and a red seconds hand with an outlined teardrop counterweight.
+  </desc>
+
+  <rect class="case" x="15" y="15" width="470" height="470" rx="58"/>
+  <rect class="case-rim" x="24" y="24" width="452" height="452" rx="51"/>
+  <rect class="dial" x="42" y="42" width="416" height="416" rx="37"/>
+
+  <!-- Inset rounded-square minute track -->
+  <path id="dotTrack"
+        d="M250 111
+           H350
+           Q389 111 389 150
+           V350
+           Q389 389 350 389
+           H150
+           Q111 389 111 350
+           V150
+           Q111 111 150 111
+           H250"
+        fill="none" stroke="none"/>
+  <g id="dots" aria-hidden="true"></g>
+
+  <!-- Numerals aligned in straight rows and columns -->
+  <g aria-hidden="true">
+    <text class="number" x="153" y="88">11</text>
+    <text class="number" x="250" y="88">12</text>
+    <text class="number" x="347" y="88">1</text>
+
+    <text class="number" x="405" y="153">2</text>
+    <text class="number" x="405" y="250">3</text>
+    <text class="number" x="405" y="347">4</text>
+
+    <text class="number" x="347" y="412">5</text>
+    <text class="number" x="250" y="412">6</text>
+    <text class="number" x="153" y="412">7</text>
+
+    <text class="number" x="95" y="347">8</text>
+    <text class="number" x="95" y="250">9</text>
+    <text class="number" x="95" y="153">10</text>
+  </g>
+
+  <text class="brand" x="250" y="331">Inspired by GE Telechron Model 2H31</text>
+
+  <!-- Hour hand: right edge extends farther toward the tip -->
+  <g id="hourHand">
+    <path class="hour-hand"
+      d="M250 266
+         L241 228
+         L237 186
+         Q237 169 249 151
+         Q263 168 264 186
+         L261 229
+         L250 266 Z"/>
+  </g>
+
+  <!-- Minute hand: left edge extends farther toward the tip -->
+  <g id="minuteHand">
+    <path class="minute-hand"
+      d="M250 269
+         L241 224
+         L238 137
+         Q238 118 249 98
+         Q258 119 257 138
+         L258 224
+         L250 269 Z"/>
+  </g>
+
+  <!-- Long seconds hand and outlined teardrop counterweight -->
+  <g id="secondHand">
+    <path class="second-line" d="M250 250 L250 70"/>
+    <path class="second-line" d="M250 325 L250 250"/>
+    <path class="second-tip"
+      d="M250 364
+         C239 352 236 342 239 334
+         C242 325 258 325 261 334
+         C264 342 261 352 250 364 Z"/>
+  </g>
+
+  <circle class="hub" cx="250" cy="250" r="7"/>
+  <circle cx="250" cy="250" r="2.2" fill="#28251e"/>
+</svg>
+</main>
+
+<script>
+(() => {
+  const svgNS = "http://www.w3.org/2000/svg";
+  const track = document.getElementById("dotTrack");
+  const dotGroup = document.getElementById("dots");
+  const trackLength = track.getTotalLength();
+
+  // Each red hour dot is followed by four black minute dots.
+  for (let i = 0; i < 60; i++) {
+    const point = track.getPointAtLength(trackLength * i / 60);
+    const dot = document.createElementNS(svgNS, "circle");
+    const isHour = i % 5 === 0;
+
+    dot.setAttribute("cx", point.x);
+    dot.setAttribute("cy", point.y);
+    dot.setAttribute("r", isHour ? "4.2" : "2.1");
+    dot.setAttribute("class", isHour ? "hour-dot" : "minute-dot");
+    dotGroup.appendChild(dot);
+  }
+
+  const hourHand = document.getElementById("hourHand");
+  const minuteHand = document.getElementById("minuteHand");
+  const secondHand = document.getElementById("secondHand");
+
+  function animate() {
+    const now = new Date();
+    const seconds = now.getSeconds() + now.getMilliseconds() / 1000;
+    const minutes = now.getMinutes() + seconds / 60;
+    const hours = (now.getHours() % 12) + minutes / 60;
+
+    hourHand.setAttribute("transform", `rotate(${hours * 30} 250 250)`);
+    minuteHand.setAttribute("transform", `rotate(${minutes * 6} 250 250)`);
+    secondHand.setAttribute("transform", `rotate(${seconds * 6} 250 250)`);
+
+    requestAnimationFrame(animate);
+  }
+
+  requestAnimationFrame(animate);
+})();
+</script>
+
+</body>
+</html>
+<noscript><table background="decor.jpg"><td><font color="#ffffff"><plaintext> 
